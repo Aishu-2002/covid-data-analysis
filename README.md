@@ -1,2 +1,15 @@
-# covid-data-analysis
-This repository contains data analysis projects related to COVID-19. It includes data exploration, visualization, and insights on COVID-19 trends and impacts. The goal is to analyze and understand COVID-19 data for better decision-making.
+# Covid-Data-analysis
+
+    A Python project that analyzes Covid-19 data using Pandas and Matplotlib. It includes data cleaning, trend analysis, and visualizations to understand the spread and impact of Covid-19 across countries.
+
+🚀 Technologies
+
+    Python, Pandas, Matplotlib,jupyter Notebook/ VS Code
+
+📊 Features
+
+     Data preprocessing
+
+     Country-wise trend analysis
+
+     Interactive visualizations
